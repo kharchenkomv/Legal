@@ -200,7 +200,7 @@ Because the App stores data locally on your device and we generally do not recei
 
 ## 11. Children’s Privacy
 
-The App is **not intended for children under 4 years of age** (or a higher age if required by local law). We do not knowingly collect personal data from children.
+The App is **not intended for children under 9 years of age** (or a higher age if required by local law). We do not knowingly collect personal data from children.
 
 If you are a parent or legal guardian and believe that your child has provided personal data to us without your consent, please contact us so that we can take appropriate action.
 
