@@ -1,6 +1,6 @@
 # Privacy Policy for My Trainer
 
-_Last updated: 2026-07-28_
+_Last updated: 2026-12-24_
 
 This Privacy Policy explains how the My Trainer mobile application (“App”, “we”, “us”, “our”) processes personal data and protects the privacy of users (“you”, “user”).
 
@@ -8,7 +8,7 @@ The App is designed as an offline trainer. All data is stored locally on your de
 
 > **Important:** This document is provided for informational purposes only and does not constitute legal advice. For full legal compliance in your specific situation, please consult a qualified lawyer.
 
-[^local]: he App uses local on-device storage to save user data. It does not require an account, does not sync data to a cloud service, and does not embed analytics SDKs.
+[^local]: The App uses local on-device storage to save user data. It does not require an account, does not sync data to a cloud service, and does not embed analytics SDKs.
 
 ---
 
@@ -23,7 +23,7 @@ For purposes of EU General Data Protection Regulation (“GDPR”), California C
 - Name: Mikhail Kharchenko
 - Email: Mikhail.Kharchenko@icloud.com
 
-[^rights]: GDPR grants data subjects rights including access, rectification, erasure (“right to be forgotten”), restriction of processing, data portability, and objection.[web:165]
+[^rights]: GDPR grants data subjects rights including access, rectification, erasure (“right to be forgotten”), restriction of processing, data portability, and objection.
 
 ---
 
@@ -48,10 +48,13 @@ It does **not** apply to:
 The App may store the following categories of information **only on your device**:
 
 - **Training data**  
-  Number of reps you have performed.
+  Number of reps you have performed and your max test results.
 
 - **Self-assessment**  
   Selected level of hardness.
+
+- **Health answers and pain flags**  
+  Your answers to the health questions shown when you first set up the App, and any pain you choose to report after a workout.
 
 - **Statistics and derived data**  
   Aggregated statistics (streaks, totals, charts and heatmaps) generated from your input.
@@ -108,7 +111,7 @@ We use your data solely for the following purposes:
 We **do not**:
 - Sell your personal data;
 - Use your data for targeted advertising or profiling;
-- Share your data with third parties for marketing purposes.[web:169]
+- Share your data with third parties for marketing purposes.
 
 ---
 
@@ -125,7 +128,7 @@ We aim to follow reasonable technical and organizational measures to protect any
 
 - Use of secure communication channels (HTTPS, TLS) when applicable;
 - Restricting access to such data to authorized persons only;
-- Retaining only the minimum amount of data necessary and for as short a period as possible.[web:170]
+- Retaining only the minimum amount of data necessary and for as short a period as possible.
 
 However, no method of transmission or storage is completely secure. You should be aware of the risks inherent in email and other Internet communications.
 
@@ -148,12 +151,12 @@ However, no method of transmission or storage is completely secure. You should b
 
 If you are located in the European Union, the European Economic Area (EEA), or other regions with similar data protection laws, you may have the following rights regarding personal data we process as a controller:
 
-- **Right to be informed** – To know what data we collect and how we use it.[web:165][web:174]  
+- **Right to be informed** – To know what data we collect and how we use it.  
 - **Right of access** – To request a copy of your personal data we hold.  
 - **Right to rectification** – To correct inaccurate or incomplete data.  
 - **Right to erasure (“right to be forgotten”)** – To request deletion of your personal data where applicable.  
 - **Right to restriction of processing** – To request that we limit how we process your data.  
-- **Right to data portability** – To request your data in a structured, commonly used and machine-readable format, where technically feasible.[web:168]  
+- **Right to data portability** – To request your data in a structured, commonly used and machine-readable format, where technically feasible.  
 - **Right to object** – To object to certain types of processing.  
 - **Right not to be subject to automated decision-making** – We do not perform automated decision-making or profiling that produces legal or similarly significant effects.
 
@@ -165,7 +168,7 @@ To exercise these rights, please contact us using the contact details in Section
 
 ## 9. Rights of California Residents (CCPA/CPRA)
 
-If you are a resident of California and the CCPA/CPRA applies to us in the future (for example, if our business grows to meet statutory thresholds), you may have the following rights:[web:160][web:172]
+If you are a resident of California and the CCPA/CPRA applies to us in the future (for example, if our business grows to meet statutory thresholds), you may have the following rights:
 
 - **Right to know** – To request information about categories and specific pieces of personal information collected, sources of information, purposes, and categories of third parties to whom information is disclosed.  
 - **Right to delete** – To request deletion of personal information, subject to legal exceptions.  
@@ -184,7 +187,7 @@ If you have any questions regarding your CCPA/CPRA rights, please contact us.
 
 ## 10. Rights of Data Subjects Under Russian Law (152‑FZ)
 
-If you are located in the Russian Federation, the Federal Law No. 152-FZ “On Personal Data” grants you rights such as:[web:170][web:167]
+If you are located in the Russian Federation, the Federal Law No. 152-FZ “On Personal Data” grants you rights such as:
 
 - The right to obtain information about the processing of your personal data;  
 - The right to demand clarification, blocking, or destruction of your personal data if it is incomplete, outdated, inaccurate, unlawfully obtained, or not necessary for the stated purpose of processing;  
@@ -241,4 +244,4 @@ If you have any questions, concerns, or requests regarding this Privacy Policy o
 - Name: Mikhail Kharchenko
 - Email: Mikhail.Kharchenko@icloud.com
 
-We will do our best to respond within the timeframes required by applicable law (for example, one month under GDPR, with possible extension in complex cases).[web:171]
+We will do our best to respond within the timeframes required by applicable law (for example, one month under GDPR, with possible extension in complex cases).
